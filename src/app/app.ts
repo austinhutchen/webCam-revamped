@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {WebcamModule} from 'ngx-webcam';
+import {webCam} from './webCam';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,WebcamModule],
+  imports: [RouterOutlet,webCam],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

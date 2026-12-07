@@ -1,0 +1,23 @@
+h2{
+color:red;
+font-size: 6svh;
+}
+header{
+padding-left: 14svw;
+border-radius: 3svw;
+border: 3vh grey;
+
+}
+.cam-component{
+max-height: 50svh;
+max-width: 50svw;
+}
+
+button{
+  border-radius: 5svh;
+font-size: 2svh;
+padding: 2svh 4svw;
+text-align: center;
+display: inline-block;
+cursor: pointer;
+}

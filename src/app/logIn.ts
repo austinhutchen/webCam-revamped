@@ -8,7 +8,7 @@ password: string;
 
 @Component({
 selector: 'app-root',
-templateUrl'logIn.html',
+templateUrl:'logIn.html',
 styleUrl:'logIn.css',
 imports: [formField],
 })

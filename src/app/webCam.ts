@@ -17,4 +17,5 @@ template: `<body>  <header> <h2> User Info </h2>
 </body>`,
 })
 
-export class webCam{}
+export class webCam{
+}

@@ -27,7 +27,7 @@ onSubmit(event:Event){
 event.preventDefault();
 const credentials = this.loginModel();
 console.log('Logging in with:',credentials);
-
+/*async login method here for firebase */
 }
 
 }  

@@ -1,6 +1,6 @@
-/*
+
 import {Component, signal} from '@angular/core';
-import {form, formField} from '@angular/forms/signals';
+import {form, FormField} from '@angular/forms/signals';
 
 interface LoginData{
 email: string;
@@ -8,14 +8,14 @@ password: string;
 }
 
 @Component({
-selector: 'app-root',
+selector: 'log-in',
 templateUrl:'logIn.html',
 styleUrl:'logIn.css',
-imports: [formField],
+imports: [FormField],
 })
 
 
-export class App{
+export class logIn{
 loginModel = signal<LoginData>({
 email:'',
 password:'',
@@ -30,4 +30,4 @@ console.log('Logging in with:',credentials);
 
 }
 
-}  */
+}  

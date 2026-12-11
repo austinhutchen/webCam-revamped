@@ -40,3 +40,6 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+#keys
+/src/app/webcam-revamped-firebase-adminsdk-fbsvc-51fb63e2c9.json

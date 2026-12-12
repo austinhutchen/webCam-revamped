@@ -7,7 +7,7 @@ import { getAnalytics } from "firebase/analytics";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyB9jJ2w5r4tqm4U1N--f9oTAOjfuvN8Bgw",
+  apiKey: "./apikey.txt",
   authDomain: "webcam-revamped.firebaseapp.com",
   databaseURL: "https://webcam-revamped-default-rtdb.firebaseio.com",
   projectId: "webcam-revamped",

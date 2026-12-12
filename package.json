@@ -28,8 +28,11 @@
     "@angular/forms": "^21.2.27",
     "@angular/platform-browser": "^21.2.27",
     "@angular/router": "^21.2.27",
+    "firebase": "^13.5.0",
+    "firebase-admin": "^14.6.0",
     "ngx-webcam": "^0.4.1",
     "rxjs": "~7.8.0",
+    "ts-md5": "^2.0.1",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
   },

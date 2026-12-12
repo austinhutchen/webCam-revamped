@@ -43,4 +43,4 @@ Thumbs.db
 
 #keys
 /src/app/webcam-revamped-firebase-adminsdk-fbsvc-442724b919.json
-/public/apikey.txt
+/public/keys.ts
